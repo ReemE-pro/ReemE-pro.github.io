@@ -67,12 +67,13 @@ nav a:last-child{min-height:40px;margin-block:2px;padding-inline:18px;border:1.5
 <p>I’m studying for my MBA at UNC Greensboro’s Bryan School, where I also earned my B.S. in business administration.</p></div>
 <img src="reem-uncg.jpg" width="372" height="430" alt="Reem sitting on the UNCG Auditorium sign beside a framed certificate, holding up a medal"></div>
 <div class="data"><dl class="facts"><div><dt>Based in</dt><dd>Greensboro, North Carolina</dd></div><div><dt>Email</dt><dd><a href="mailto:reemelzebir@gmail.com">reemelzebir@gmail.com</a></dd></div><div><dt>Studying</dt><dd>MBA, expected May 2028</dd></div><div><dt>Native language</dt><dd>Arabic</dd></div></dl>
-<ul class="nums"><li><b>15+</b>student employees supervised</li><li><b>2</b>outreach sites run at once</li><li><b>8</b>professional certificates</li><li><b>7</b>projects on this site</li></ul></div></div>
+<ul class="nums"><li><b>15+</b>student employees supervised</li><li><b>2</b>outreach sites run at once</li><li><b>8</b>professional certificates</li><li><b>8</b>projects on this site</li></ul></div></div>
 <div class="w" style="padding-bottom:clamp(38px,5vw,68px)"><div class="split"><h2>Selected work</h2><div class="rows">
 <a href="#project-pilot"><h3>Two-site community outreach pilot</h3><p>Logistics and in-person outreach for Mustard Seed Community Health.</p></a>
 <a href="#project-xculture"><h3>International market expansion plan</h3><p>Led a global virtual team from research to client presentation.</p></a>
 <a href="#project-water"><h3>Landing page for charity: water</h3><p>Turned a student persona into a headline, a design and a working page.</p></a>
 <a href="#project-intel"><h3>Sustainability analysis of Intel</h3><p>Used data on 19,719 devices to show where reuse saves the most energy.</p></a>
+<a href="#project-grammy"><h3>GRAMMY U A/B test</h3><p>Compared two ad buttons to see which one gets more sign-ups.</p></a>
 </div></div></div>
 </section>
 
@@ -86,7 +87,7 @@ nav a:last-child{min-height:40px;margin-block:2px;padding-inline:18px;border:1.5
 .chart{margin:24px 0 0}.chart h3{margin-bottom:4px}.chart ol{list-style:none;margin:14px 0 0;padding:0;display:grid;gap:7px}
 .chart li{display:grid;grid-template-columns:4.6em minmax(0,1fr) 7.4em;gap:12px;align-items:center;max-width:none;font-size:15px}
 .chart li i{display:flex;align-items:center;height:26px}.chart li i::before{content:"";flex:none;width:calc(var(--v)*1.55%);height:100%;background:var(--stone);border-radius:0 5px 5px 0}.chart li.top5 i::before{background:var(--hit)}
-.chart li b{font-weight:650;margin-left:8px;font-style:normal}.chart li span:last-child{text-align:right;color:var(--soft)}
+.chart .ab li{grid-template-columns:7em minmax(0,1fr) 6.6em}.chart li b{font-weight:650;margin-left:8px;font-style:normal}.chart li span:last-child{text-align:right;color:var(--soft)}
 .proj .soft{margin-top:8px;font-size:16px}.proj dt{font-weight:650}.proj dd+dt{margin-top:16px}
 .proj dd p+p{margin-top:8px}
 .more{background:var(--stone)}.more ul{list-style:none;padding:0;display:grid;gap:20px}
@@ -112,9 +113,15 @@ nav a:last-child{min-height:40px;margin-block:2px;padding-inline:18px;border:1.5
 <dt>What I found</dt><dd><p>Together the devices saved about 276 metric tons of CO₂ in a year, roughly what 60 cars emit. Two thirds were under five years old, but the oldest saved more than four times as much energy each as the newest.</p></dd>
 <dt>My recommendation</dt><dd><p>Set up targeted recovery of devices aged five years and older, where each one saves the most.</p></dd></dl>
 <figure class="chart"><h3>Older devices save more energy</h3><figcaption class="soft">Average energy saved per device each year in kWh, by device age. Yellow marks the ages I recommended targeting.</figcaption><ol><li><span>1 year</span><i style="--v:12.1"><b>12.1</b></i><span>1,003 devices</span></li><li><span>2 years</span><i style="--v:16.6"><b>16.6</b></i><span>1,962 devices</span></li><li><span>3 years</span><i style="--v:23.8"><b>23.8</b></i><span>5,683 devices</span></li><li><span>4 years</span><i style="--v:28.3"><b>28.3</b></i><span>4,630 devices</span></li><li class=top5><span>5 years</span><i style="--v:35.1"><b>35.1</b></i><span>3,595 devices</span></li><li class=top5><span>6 years</span><i style="--v:40.0"><b>40.0</b></i><span>1,706 devices</span></li><li class=top5><span>7 years</span><i style="--v:46.6"><b>46.6</b></i><span>785 devices</span></li><li class=top5><span>8 years</span><i style="--v:52.5"><b>52.5</b></i><span>355 devices</span></li></ol></figure></div></article>
+<article class="proj split" id="project-grammy"><div><h2>GRAMMY U A/B test</h2><p class="soft">Global Career Accelerator, summer 2025. Excel, A/B testing</p></div><div><dl>
+<dt>The problem</dt><dd><p>Would a more specific button get more people to join GRAMMY U?</p></dd>
+<dt>What I did</dt><dd><p>I compared “Learn More” with “Become a GRAMMY U Member” across 7,896 ad viewers in a course dataset.</p></dd>
+<dt>What I found</dt><dd><p>Sign-ups rose from 3.1% to 3.9%, about 23% higher.</p></dd>
+<dt>My recommendation</dt><dd><p>Use the new button in future ads, and track cost per new member to confirm it pays off.</p></dd></dl>
+<figure class="chart"><h3>The specific button got more sign-ups</h3><figcaption class="soft">Share of ad viewers who became members, by button.</figcaption><ol class="ab"><li><span>Learn More</span><i style="--v:40"><b>3.1%</b></i><span>119 of 3,797</span></li><li class="top5"><span>Become a GRAMMY U Member</span><i style="--v:49.2"><b>3.9%</b></i><span>158 of 4,099</span></li></ol></figure></div></article>
 </div>
 <div class="more"><div class="w sec split"><h2>More projects</h2><ul>
-<li><h3>GRAMMY U campaign and A/B test</h3>Planned a social ad campaign to grow membership, then tested calls to action for statistical significance and recommended where to move budget.</li>
+<li><h3>GRAMMYs merchandise campaign</h3>Planned a paid social campaign to sell merchandise after the awards, choosing the audience, channels and ad formats.</li>
 <li><h3>SEO content for CeraVe</h3>Researched keywords in Semrush and Google Trends and wrote three blog posts in the brand’s voice.</li>
 <li><h3>Skincare app prototype</h3>Researched what holds back first-time skincare users, sketched wireframes, then refined them through usability testing.</li></ul></div></div>
 </section>
@@ -133,7 +140,7 @@ nav a:last-child{min-height:40px;margin-block:2px;padding-inline:18px;border:1.5
 <div class="job"><h3>Member Services Assistant</h3><p class="soft">UNC Greensboro, Recreation and Wellness. May to November 2024</p><ul><li>Handled passes, memberships, equipment check-out and registrations in Innosoft Fusion.</li><li>Checked identification at entry and enforced facility and fitness policies.</li></ul></div>
 <div class="job"><h3>Cashier, Customer Service</h3><p class="soft">UNC Greensboro, Spartan ID Center. May to December 2023</p><ul><li>Issued and managed university ID cards, and resolved complex ID issues in person and by phone.</li><li>Developed a systematic way to track staff card issuance in Excel.</li><li>Advised students on meal plan options.</li></ul></div></div></div>
 <div class="cv split"><h2>Education</h2><div><p>University of North Carolina at Greensboro, Bryan School of Business and Economics</p><ul><li><strong>Master of Business Administration</strong>, expected May 2028</li><li><strong>B.S. Business Administration, Management</strong>, December 2025, minor in Information Technology. Alpha Lambda Delta Honor Society</li></ul></div></div>
-<div class="cv split"><h2>Skills</h2><dl><dt>Coordination and support</dt><dd>Client coordination, stakeholder communication, scheduling, event coordination, customer service</dd><dt>Systems</dt><dd>Excel, Microsoft Office, Google Workspace, CRM systems, database management, website content management</dd><dt>Languages</dt><dd>Arabic (native)</dd></dl></div>
+<div class="cv split"><h2>Skills</h2><dl><dt>Coordination and support</dt><dd>Client coordination, stakeholder communication, scheduling, event coordination, customer service</dd><dt>Systems</dt><dd>Excel, Python (pandas), Microsoft Office, Google Workspace, CRM systems, database management, website content management</dd><dt>Languages</dt><dd>Arabic (native)</dd></dl></div>
 <div class="cv split"><h2>Certificates</h2><ul style="margin-top:0"><li>Emerging Leaders, Truist Leadership Institute, December 2025</li><li>Nonprofit Capacity and Career Readiness, MobilizeGreen, August 2025</li><li>Intercultural Skills, AI Professional Skills, UX/UI and Prototyping, and Data Visualization, The Global Career Accelerator, August 2025</li><li>International Business Consulting, X-Culture, May 2025</li><li>Microsoft Office Specialist: Excel 2016 Expert, January 2022</li></ul></div>
 <div class="cv split"><h2>Projects</h2><p><a href="#projects">See the project write-ups</a></p></div></div>
 </section>
